@@ -13,7 +13,7 @@ Here you have some guidelines to post your issue in our [forum](http://ebizmarts
 * If you have issues with the sync follow this steps:
  * open a ssh console
  * go to your magento root directory
- * run the script `m4mlog.sh apikey XXXXX [id]`, where XXX is
+ * run the script `m4mlog.sh apikey XXX [id]`, where XXX is
     * ORD if you have issues with the orders
     * QUO if you have issues with the carts
     * PRO if you have issues with the products
