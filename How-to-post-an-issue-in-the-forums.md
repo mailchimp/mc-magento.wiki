@@ -13,13 +13,15 @@ Here you have some guidelines to post your issue in our [forum](http://ebizmarts
 * If you have issues with the sync follow this steps:
  * open a ssh console
  * go to your magento root directory
- * then go to the directory var/log
- * on this directory you have files in the for xxxxxx.Request.log (if you has the Mailchimp4Magento log enabled). Where xxxxxx is an id of each Mailchimp batch.
- * if you don't know the id of your register with problems run `grep XXX *.Request.log`, where XXX is
+ * run the script `m4mlog.sh apikey XXXXX [id]`, where XXX is
     * ORD if you have issues with the orders
     * QUO if you have issues with the carts
     * PRO if you have issues with the products
     * CUS if you have issues with the customers
- * if know the id of your register with problems run `grep 'XXX.*YYY' *.Request.log`, where YYY is the id of your register and XXX is the same that above
+
+     and apikey is your mailchimp api key and id is the id of your register (if you know it)
+ * This script generate 2 files in the magento root directory, request.tgz and responses.tgz, keep them for sure we need them (but don't post them in the forum, they contain private information)
+
+### Please help us to help you and make a better extension
  
 
