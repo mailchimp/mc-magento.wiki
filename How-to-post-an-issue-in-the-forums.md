@@ -4,6 +4,7 @@ Here you have some guidelines to post your issue in our [forum](http://ebizmarts
 
 * Before creating an issue, please search the forum for a response for the same situation like yours.
 * If you found something similar to your problem, please evaluate follow the same thread (this help other users to find solutions).
+* If you already have a thread about an issue, please don't open a new one for the same issue, if you do this the history of the issue is so hard to follow, keep all the history in the same thread
 * Post your Magento and Mailchimp4Magento exact version (please don't say something like "the last", specify your exact versions).
 * Let us know your extension configuration. The extension has a lot of options who changes the behavior, so is important to us know your configuration (please, attach an image of your configuration with your sensitive data protected) 
 * Before post your issue enable both, the Magento general log and the Mailchimp4Magento extension log and take a look at the logs (the logs are in the var/log directory under your Magento root directory).
