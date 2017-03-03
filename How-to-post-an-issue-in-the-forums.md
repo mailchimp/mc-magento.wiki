@@ -22,6 +22,11 @@ Here you have some guidelines to post your issue in our [forum](http://ebizmarts
 
      and apikey is your mailchimp api key and id is the id of your register (if you know it)
  * This script generate 2 files in the magento root directory, request.tgz and responses.tgz, keep them for sure we need them (but don't post them in the forum, they contain private information)
+ * Optionally, if you have version 1.1.5 and up, you can download individual response file from the error grid (Newsletter > Mailchimp Errors )
+    * Search in the grid for the error and download the Response direct from the grid
+    * Find the corresponding xxxx.request.log with the same batch id in var/log (where xxxx is the same batch id in the errors grid)
+    * Copy the description error or capture a picture of the grid
+    * Attach it all. Please note that some errors can have the same batch id, in this case you must attach only one time the request and the response.
 
 ### Please help us to help you and make a better extension
  
