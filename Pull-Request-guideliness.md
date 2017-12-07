@@ -1,4 +1,4 @@
-Contribution requirements
+### Contribution requirements
 
 1) Contributions must adhere to Magento coding standards.
 2) Pull requests (PRs) must be accompanied by a meaningful description of their purpose. Comprehensive descriptions increase the chances that a pull request is merged quickly and without additional clarification requests.
