@@ -1,6 +1,6 @@
 ### Contribution requirements
 
-1) Contributions must adhere to Magento coding standards.
+1) Contributions must adhere to [Magento coding standards](http://devdocs.magento.com/guides/v2.0/coding-standards/bk-coding-standards.html).
 2) Pull requests (PRs) must be accompanied by a meaningful description of their purpose. Comprehensive descriptions increase the chances that a pull request is merged quickly and without additional clarification requests.
 3) Commits must be accompanied by meaningful commit messages.
 4) PRs that include bug fixing must be accompanied by the creation of an issue describing the bug following [Issue reporting guidelines](https://github.com/mailchimp/mc-magento/wiki/Issue-reporting-guidelines).
